@@ -1,0 +1,1517 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body{
+    background: linear-gradient(#222, #000);
+    font-family: "Castoro Titling", serif;
+    color: white;
+}
+
+nav{
+    background: white;
+    color: #222;
+    font-family: "Castoro Titling", serif;
+    font-size: 95px;
+    text-align: center;
+}
+
+.grid{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 60px;
+}
+
+a{
+    appearance:none;
+    border: 1px solid;
+    background-color:#222;
+    box-shadow: 2px 2px 0 2px #0000;
+    cursor: pointer;
+    transition: 0.1s ease;
+    padding: 0.5em 1em;
+    font-family:"Castoro Titling", serif;
+    font-size: 1.3rem;
+    display: block;
+    width:fit-content;
+    margin:0 auto;
+    color: white;
+    text-decoration: none;
+    align-items: center;
+    z-index: 4;
+}
+
+h2{
+    font-family: "Castoro Titling", serif ;
+    font-size:70px ;
+    text-align: center;
+}
+
+footer h3{
+    background: white;
+    color: black;
+    font-family:  "IM Fell English SC", serif;
+}
+
+footer p{
+    background: black;
+    color: white;
+    text-align: center;
+}
+
+.slider-box{
+    width: 1280px;
+    height: auto;
+    margin: 10px auto 0;
+    overflow: hidden;
+}
+.slider-box ul{
+    display: flex;
+    padding: 0;
+    gap:260px;
+    width: calc(300px*7);
+    animation: slider 5s infinite alternate ease-in-out;
+}
+.slider-box li{
+    width: calc(300px/7);
+    list-style: none;
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.slider-box img{
+    width: 300px;
+    height: 476px;
+    object-fit: cover;
+}
+@keyframes slider{
+    0%   { margin-left: 0px; }
+    10%  { margin-left: 0px; }
+
+    14%  { margin-left: -14.28px; }
+    24%  { margin-left: -14.28px; }
+
+    28%  { margin-left: -28.57px; }
+    38%  { margin-left: -28.57px; }
+
+    42%  { margin-left: -42.85px; }
+    52%  { margin-left: -42.85px; }
+
+    56%  { margin-left: -57.14px; }
+    66%  { margin-left: -57.14px; }
+
+    70%  { margin-left: -71.42px; }
+    80%  { margin-left: -71.42px; }
+
+    84%  { margin-left: -85.71px; }
+    100% { margin-left: -85.71px; }
+}
+
+
+
+@media(max-width: 600px){
+    body{
+        padding: 5px;
+    }
+    .slider-box{
+        width: 100%;
+    }
+   
+}
+
+
+
+
+@media (max-width:900px){
+    .grid{
+        grid-template-columns: repeat(6,2fr);
+    }
+    .name{
+        grid-column: span 3;
+    }
+   
+}
+
+/*Movil*/
+
+@media(max-width:600px){
+
+    .grid{
+        grid-template-columns: 1fr;
+    }
+
+    .name{
+        grid-column: span 1;
+    }
+
+}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Camacho.css">
+    <link rel="shortcut icon" href="Imagenes_INTRO/Cabeza ta.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="shortcut icon" href="Imagenes_INTRO/Cabeza ta.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Castoro+Titling&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&display=swap" rel="stylesheet">
+    <title>Eduardo Camacho</title>
+</head>
+<body>
+    <header>
+   <img src="Imagenes_INTRO/Cabeza tatuaje.jpg" alt="Mi logo" width="100">
+ </header>
+ <nav>
+    <p>ESCALA DE GRISES</p>
+ </nav>
+ <main>
+    <article class="Gang">
+              <h2 class="name_g">
+                Eduardo Camacho
+              </h2>
+         <div class="slider-box">
+                <ul>
+                    <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.14.png" alt="14">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.15.png" alt="15">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.16.png" alt="16">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.17.png" alt="17">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.18.png" alt="18">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.19.png" alt="19">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.20.png" alt="20">
+                    </li>
+                </ul>
+            </div>
+         <section>
+            <ul>
+                <li>
+                    <h3>
+                      Ubiacion
+                    </h3>
+                    <i class="fa-brands fa-rebel"></i>
+                    <a href="https://www.instagram.com/studio33.mx?igsh=M3N6cHcxNGJ5cTk1">Ir</a>
+                </li>
+                <li>
+                    <h3>
+                      Instagram
+                    </h3>
+                    <i class="fa-brands fa-instagram"></i>
+                    <a href="https://www.instagram.com/eduardo_co19?igsh=emxkc3libDlleWh3">Ir</a>
+                </li>
+                <li>
+                    <h3>
+                      Tik Tok
+                    </h3>
+                    <i class="fa-brands fa-tiktok"></i>
+                    <a href="https://www.tiktok.com/@eduardo.co1921?_r=1&_t=ZS-95J8z2gMAOj">Ir</a>
+                </li>
+            </ul>
+         </section>
+        </article>
+ </main>
+    <footer>
+        <h3>Roberto Hernandez Reyes</h3>
+        <p>Proyecto final "Diseño de Paginas Web"</p>
+    </footer>    
+</body>
+</html>
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body{
+    background: linear-gradient(#222, #000);
+    font-family: "Castoro Titling", serif;
+    color: white;
+}
+
+nav{
+    background: white;
+    color: #222;
+    font-family: "Castoro Titling", serif;
+    font-size: 95px;
+    text-align: center;
+}
+
+.grid{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 60px;
+}
+
+a{
+    appearance:none;
+    border: 1px solid;
+    background-color:#222;
+    box-shadow: 2px 2px 0 2px #0000;
+    cursor: pointer;
+    transition: 0.1s ease;
+    padding: 0.5em 1em;
+    font-family:"Castoro Titling", serif;
+    font-size: 1.3rem;
+    display: block;
+    width:fit-content;
+    margin:0 auto;
+    color: white;
+    text-decoration: none;
+    align-items: center;
+    z-index: 4;
+}
+
+h2{
+    font-family: "Castoro Titling", serif ;
+    font-size:70px ;
+    text-align: center;
+}
+
+footer h3{
+    background: white;
+    color: black;
+    font-family:  "IM Fell English SC", serif;
+}
+
+footer p{
+    background: black;
+    color: white;
+    text-align: center;
+}
+
+.slider-box{
+    width: 1280px;
+    height: auto;
+    margin: 10px auto 0;
+    overflow: hidden;
+}
+.slider-box ul{
+    display: flex;
+    padding: 0;
+    gap:260px;
+    width: calc(300px*7);
+    animation: slider 5s infinite alternate ease-in-out;
+}
+.slider-box li{
+    width: calc(300px/7);
+    list-style: none;
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.slider-box img{
+    width: 300px;
+    height: 476px;
+    object-fit: cover;
+}
+@keyframes slider{
+    0%   { margin-left: 0px; }
+    10%  { margin-left: 0px; }
+
+    14%  { margin-left: -14.28px; }
+    24%  { margin-left: -14.28px; }
+
+    28%  { margin-left: -28.57px; }
+    38%  { margin-left: -28.57px; }
+
+    42%  { margin-left: -42.85px; }
+    52%  { margin-left: -42.85px; }
+
+    56%  { margin-left: -57.14px; }
+    66%  { margin-left: -57.14px; }
+
+    70%  { margin-left: -71.42px; }
+    80%  { margin-left: -71.42px; }
+
+    84%  { margin-left: -85.71px; }
+    100% { margin-left: -85.71px; }
+}
+
+
+
+@media(max-width: 600px){
+    body{
+        padding: 5px;
+    }
+    .slider-box{
+        width: 100%;
+    }
+   
+}
+
+
+
+
+@media (max-width:900px){
+    .grid{
+        grid-template-columns: repeat(6,2fr);
+    }
+    .name{
+        grid-column: span 3;
+    }
+   
+}
+
+/*Movil*/
+
+@media(max-width:600px){
+
+    .grid{
+        grid-template-columns: 1fr;
+    }
+
+    .name{
+        grid-column: span 1;
+    }
+
+}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Gangsta.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="shortcut icon" href="Imagenes_INTRO/Cabeza ta.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Castoro+Titling&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&display=swap" rel="stylesheet">
+    <title>Gangsta Fairy</title>
+</head>
+<body>
+ <header>
+   <img src="Imagenes_INTRO/Cabeza tatuaje.jpg" alt="Mi logo" width="100">
+ </header>
+ <nav>
+    <p>ESCALA DE GRISES</p>
+ </nav>
+ <main>
+    <article class="Gang">
+              <h2 class="name_g">
+                Gangsta Fairy
+              </h2>
+         <div class="slider-box">
+            <ul>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.1.png" alt="1">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.2.png" alt="2">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.3.png" alt="3">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.4.png" alt="4">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.5.png" alt="5">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.6.png" alt="6">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.7.png" alt="7">
+                </li>
+            </ul>
+         </div>
+         <section>
+            <ul>
+                <li>
+                    <h3>
+                      Ubiacion
+                    </h3>
+                    <i class="fa-brands fa-rebel"></i>
+                    <p>¡¡¡Estudio Privado!!!</p>
+                </li>
+                <li>
+                    <h3>
+                      Instagram
+                    </h3>
+                    <i class="fa-brands fa-instagram"></i>
+                    <a href="https://www.instagram.com/gangstafairy_tattoo?igsh=ZG83Ync1NG5tNW15">Ir</a>
+                </li>
+                <li>
+                    <h3>
+                      Tik Tok
+                    </h3>
+                    <i class="fa-brands fa-tiktok"></i>
+                    <a href="https://www.tiktok.com/@gangstafairyy?_r=1&_t=ZS-95J6Dh1artU">Ir</a>
+                </li>
+            </ul>
+         </section>
+        </article>
+ </main>
+    <footer>
+        <h3>Roberto Hernandez Reyes</h3>
+        <p>Proyecto final "Diseño de Paginas Web"</p>
+    </footer>    
+</body>
+</html>
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body{
+    background: linear-gradient(#222, #000);
+    font-family: "Castoro Titling", serif;
+    color: white;
+}
+
+nav{
+    background: white;
+    color: #222;
+    font-family: "Castoro Titling", serif;
+    font-size: 95px;
+    text-align: center;
+}
+
+.grid{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 60px;
+}
+
+a{
+    appearance:none;
+    border: 1px solid;
+    background-color:#222;
+    box-shadow: 2px 2px 0 2px #0000;
+    cursor: pointer;
+    transition: 0.1s ease;
+    padding: 0.5em 1em;
+    font-family:"Castoro Titling", serif;
+    font-size: 1.3rem;
+    display: block;
+    width:fit-content;
+    margin:0 auto;
+    color: white;
+    text-decoration: none;
+    align-items: center;
+    z-index: 4;
+}
+
+h2{
+    font-family: "Castoro Titling", serif ;
+    font-size:70px ;
+    text-align: center;
+}
+
+footer h3{
+    background: white;
+    color: black;
+    font-family:  "IM Fell English SC", serif;
+}
+
+footer p{
+    background: black;
+    color: white;
+    text-align: center;
+}
+
+.slider-box{
+    width: 1280px;
+    height: auto;
+    margin: 10px auto 0;
+    overflow: hidden;
+}
+.slider-box ul{
+    display: flex;
+    padding: 0;
+    gap:260px;
+    width: calc(300px*7);
+    animation: slider 5s infinite alternate ease-in-out;
+}
+.slider-box li{
+    width: calc(300px/7);
+    list-style: none;
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.slider-box img{
+    width: 300px;
+    height: 476px;
+    object-fit: cover;
+}
+@keyframes slider{
+    0%   { margin-left: 0px; }
+    10%  { margin-left: 0px; }
+
+    14%  { margin-left: -14.28px; }
+    24%  { margin-left: -14.28px; }
+
+    28%  { margin-left: -28.57px; }
+    38%  { margin-left: -28.57px; }
+
+    42%  { margin-left: -42.85px; }
+    52%  { margin-left: -42.85px; }
+
+    56%  { margin-left: -57.14px; }
+    66%  { margin-left: -57.14px; }
+
+    70%  { margin-left: -71.42px; }
+    80%  { margin-left: -71.42px; }
+
+    84%  { margin-left: -85.71px; }
+    100% { margin-left: -85.71px; }
+}
+
+
+
+@media(max-width: 600px){
+    body{
+        padding: 5px;
+    }
+    .slider-box{
+        width: 100%;
+    }
+   
+}
+
+
+
+
+@media (max-width:900px){
+    .grid{
+        grid-template-columns: repeat(6,2fr);
+    }
+    .name{
+        grid-column: span 3;
+    }
+   
+}
+
+/*Movil*/
+
+@media(max-width:600px){
+
+    .grid{
+        grid-template-columns: 1fr;
+    }
+
+    .name{
+        grid-column: span 1;
+    }
+
+}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Ignis.css">
+    <link rel="shortcut icon" href="Imagenes_INTRO/Cabeza ta.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="shortcut icon" href="Imagenes_INTRO/Cabeza ta.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Castoro+Titling&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&display=swap" rel="stylesheet">
+    <title>Ignis Ink</title>
+</head>
+<body>
+    <header>
+   <img src="Imagenes_INTRO/Cabeza tatuaje.jpg" alt="Mi logo" width="100">
+ </header>
+ <nav>
+    <p>ESCALA DE GRISES</p>
+ </nav>
+ <main>
+    <article class="Gang">
+              <h2 class="name_g">
+                Ignis Ink.
+              </h2>
+         <div class="slider-box">
+            <ul>
+                 <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.8.png" alt="8">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.9.png" alt="9">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.10.png" alt="10">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.11.png" alt="11">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.12.png" alt="12">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.13.png" alt="13">
+                </li>
+            </ul>
+         </div>
+         <section>
+            <ul>
+                <li>
+                    <h3>
+                      Estudio
+                    </h3>
+                    <i class="fa-brands fa-rebel"></i>
+                    <a href="https://burialartgallery.com/services/estudio-de-tatuaje/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAb21jcARASzZleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAacfbseQ3FZpl5V8I9GVfBwgAr3k2A02pkzGlyvkBdUni8V2dAka5Uf63znlkg_aem_dx-1e0X_9gCz1F48bHVB_Q">Ir</a>
+                </li>
+                <li>
+                    <h3>
+                      Instagram
+                    </h3>
+                    <i class="fa-brands fa-instagram"></i>
+                    <a href="https://www.instagram.com/ignis.ink?igsh=MWNmZTQ2dWR0N2g4dw==">Ir</a>
+                </li>
+                <li>
+                    <h3>
+                      Tik Tok
+                    </h3>
+                    <i class="fa-brands fa-tiktok"></i>
+                    <a href="https://www.tiktok.com/@ignis.ink?_r=1&_t=ZS-95J80MI623Z">Ir</a>
+                </li>
+            </ul>
+         </section>
+        </article>
+ </main>
+    <footer>
+        <h3>Roberto Hernandez Reyes</h3>
+        <p>Proyecto final "Diseño de Paginas Web"</p>
+    </footer>    
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/ScrollSmoother.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/ScrollToPlugin.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Castoro+Titling&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="Imagenes_INTRO/Cabeza ta.ico" type="image/x-icon">
+    <title>Escala de Grises</title>
+</head>
+<body>
+      <header id="Titulo">
+        <img src="Imagenes_INTRO/Cabeza tatuaje.jpg" alt="Cabezal-Esacala-de-grises">
+    </header>
+    <div id="smooth-wrapper">
+  <div id="smooth-content">
+    <div class="logo-section">
+        <g id="logo-scroll-smoother">
+          <g id="logo-scroll">
+            <path class="scroll-letter" d="M13.2,138.9c0.2-2.2,0.9-4.3,2-6.5c1.2-2.1,2.5-3.9,4.1-5.2c7.4,4.5,14.3,6.7,20.6,6.7c2.9,0,5.2-0.7,6.7-2.1
+            c1.5-1.4,2.3-3.1,2.3-5c0-3.4-2.3-6.1-6.8-8.2l-12-5.1c-9.7-4.2-14.5-10.4-14.5-18.7c0-6.2,2.3-11.3,7-15.2
+            c4.7-3.9,10.9-5.9,18.5-5.9s15.2,1.9,22.7,5.8c-0.3,4.7-2.1,8.6-5.3,11.7c-6.9-3.3-13.1-5-18.4-5c-2.8,0-4.9,0.7-6.4,2
+            c-1.5,1.3-2.2,2.8-2.2,4.5c0,2.7,2.1,5,6.3,6.8l12.2,5.1c4.9,2.1,8.7,4.9,11.4,8.3c2.7,3.4,4,7.3,4,11.7c0,6.5-2.3,11.7-6.9,15.7
+            c-4.6,4-11.2,6-19.7,6c-4.2,0-8.6-0.7-13.2-2C21,143.1,16.9,141.2,13.2,138.9z" />
+            <path class="scroll-letter" d="M100.2,116.3c0-0.3,0-0.6,0-0.9c0-3.8-0.4-6.7-1.2-8.6c-0.8-1.9-2.4-2.9-5-2.9c-2.5,0-4.4,1.2-5.4,3.7
+            c-1.1,2.5-1.6,6.4-1.6,11.9c0,5.4,0.8,9.3,2.3,11.6c1.5,2.3,3.9,3.4,7.1,3.4c3.2,0,6.9-1.5,11.2-4.4c1.2,0.7,2.4,1.9,3.6,3.6
+            c1.2,1.7,1.9,3.3,2.2,4.8c-2.3,2.4-5.2,4.3-8.8,5.7c-3.5,1.4-7.2,2.1-10.9,2.1c-7.1,0-12.6-2.4-16.5-7.2
+            c-3.8-4.8-5.8-11.6-5.8-20.2s2.2-15.2,6.6-19.7c4.4-4.5,9.6-6.7,15.7-6.7c6,0,10.9,1.6,14.5,4.7c3.7,3.1,5.5,7.1,5.5,12
+            c0,2.4-0.7,4.3-2,5.6c-1.3,1.3-3.2,1.9-5.6,1.9C103.9,116.8,101.9,116.7,100.2,116.3z" />
+            <path class="scroll-letter" d="M120,101.2c0.3-1.4,0.9-2.8,1.8-4.4c1-1.6,1.9-2.7,2.9-3.5c6.1,0.6,10.2,3.7,12.4,9.2
+            c2.6-6.1,6.9-9.1,12.9-9.1c2.2,0,4.5,0.3,6.6,0.8c0,2-0.3,4.3-1,7.1c-0.7,2.8-1.6,5.1-2.8,7.1c-1.4-0.5-3.1-0.8-5.1-0.9
+            c-3.6,0-6.5,1.8-8.8,5.5V145c-2,0.4-4.5,0.6-7.4,0.6c-2.9,0-5.5-0.2-7.8-0.6v-33.3C123.8,106.6,122.5,103.1,120,101.2z" />
+            <path class="scroll-letter" d="M199.4,98.6c4.9,4.9,7.3,11.9,7.3,21c0,9.1-2.4,16.1-7.3,21c-4,4-9.4,6-16,6c-6.7,0-12-2-16-6
+            c-4.9-4.9-7.3-11.9-7.3-21c0-9.1,2.4-16.1,7.3-21c4-3.9,9.3-5.9,16-5.9C190,92.7,195.4,94.6,199.4,98.6z M177.2,108.1
+            c-1.1,2.7-1.6,6.6-1.6,11.5c0,5,0.5,8.8,1.6,11.5c1.1,2.7,3.1,4,6.2,4s5.1-1.3,6.2-4c1.1-2.7,1.6-6.5,1.6-11.5
+            c0-5-0.5-8.8-1.6-11.5c-1.1-2.7-3.1-4.1-6.2-4.1S178.2,105.3,177.2,108.1z" />
+            <path class="scroll-letter" d="M235.4,133.9h3c0.8,2.2,1.2,4.3,1.2,6.3c0,2-0.1,3.5-0.3,4.3c-4.1,0.7-8,1-11.7,1c-3.7,0-6.6-1.1-8.5-3.3
+            c-1.9-2.2-2.9-5.6-2.9-10.4V70.6l0.7-0.7h5.9c3,0,5.1,0.7,6.4,2.1c1.3,1.4,1.9,3.8,1.9,7.1v50
+            C231.1,132.3,232.5,133.9,235.4,133.9z" />
+            <path class="scroll-letter" d="M266.1,133.9h3c0.8,2.2,1.2,4.3,1.2,6.3c0,2-0.1,3.5-0.3,4.3c-4.1,0.7-8,1-11.7,1c-3.7,0-6.6-1.1-8.5-3.3
+            c-1.9-2.2-2.9-5.6-2.9-10.4V70.6l0.7-0.7h5.9c3,0,5.1,0.7,6.4,2.1c1.3,1.4,1.9,3.8,1.9,7.1v50
+            C261.8,132.3,263.2,133.9,266.1,133.9z" />
+          </g>
+        </g>
+        <g id="by-greensock">
+          <path class="by-greensock-letter" d="M291.3,187.6c2.6,0,4.7,1.1,6.1,3.3c1.4,2.2,2.2,5.3,2.2,9.2s-1,6.9-3,9.1c-2,2.1-4.4,3.2-7.2,3.2
+        c-2.8,0-5.6-0.5-8.5-1.6v-34.5l0.3-0.3h1.2c0.7,0,1.2,0.2,1.4,0.5c0.2,0.4,0.3,0.9,0.3,1.8v12.4
+        C286.3,188.6,288.6,187.6,291.3,187.6z M296.2,199.8c0-3.2-0.5-5.5-1.5-7c-1-1.5-2.2-2.3-3.6-2.3c-1.4,0-2.7,0.3-3.8,1
+        c-1.2,0.7-2.2,1.5-3,2.6v14.7c1.5,0.6,3.3,0.9,5.2,0.9c1.9,0,3.5-0.9,4.9-2.6C295.5,205.4,296.2,203,296.2,199.8z" />
+          <path class="by-greensock-letter" d="M323.3,188.2l-6.8,23c-1.2,4.2-2.6,7.2-4,8.9c-1.4,1.7-3.5,2.6-6.2,2.6c-1.3,0-2.6-0.2-3.8-0.6
+        c0-0.1,0-0.2,0-0.2c0-0.8,0.3-1.5,0.8-2.2c0.8,0.3,1.9,0.5,3.1,0.5c1.8,0,3.2-0.6,4.1-1.8c0.9-1.2,1.8-3.1,2.5-5.7l0.1-0.5
+        c-0.8-0.1-1.4-0.3-1.8-0.6c-0.4-0.3-0.8-0.9-1.1-1.8l-7-21.6c0.9-0.4,1.5-0.6,2-0.6c0.9,0,1.5,0.5,1.8,1.6l4,12.5
+        c0.9,3,1.7,5.6,2.4,7.7c0.1,0.2,0.2,0.3,0.5,0.3l6.1-21.9c0.5-0.1,1-0.1,1.6-0.1s1.1,0.1,1.6,0.2L323.3,188.2z" />
+          <path class="by-greensock-letter" d="M352.3,195.3h7.4c1,0,1.7,0.2,2.1,0.5c0.4,0.4,0.6,1,0.6,1.9v12.7c-3.5,1.4-7.3,2.2-11.5,2.2
+        c-2.5,0-4.6-0.5-6.3-1.5c-1.8-1-3.2-2.3-4.1-4c-1.9-3.2-2.8-7.1-2.8-11.6c0-3.1,0.4-5.8,1.2-8.1c0.8-2.3,1.9-4.2,3.2-5.5
+        c2.6-2.6,5.8-4,9.5-4c2,0,4,0.3,6,1c2,0.7,3.6,1.6,4.9,2.7c-0.3,1.1-0.9,2-1.9,2.7c-2.7-2.2-5.8-3.2-9.3-3.2
+        c-2.9,0-5.2,1.1-7.1,3.4c-1.9,2.3-2.8,6-2.8,11c0,9.3,3.4,14,10.2,14c2.8,0,5.3-0.4,7.5-1.2v-6.9c0-1.4,0-2.4,0-2.9h-5.5
+        c-1.1,0-1.6-0.6-1.6-1.7C352,196.4,352.1,195.9,352.3,195.3z" />
+          <path class="by-greensock-letter" d="M369.1,189.5c0.3-0.8,0.8-1.5,1.5-1.9c1.8,0.7,2.9,2.1,3.3,4.4c1.4-2.9,3.6-4.4,6.6-4.4c0.7,0,1.4,0.1,2.2,0.2
+        c0,1.3-0.3,2.4-0.8,3.2c-0.3,0-0.9,0-1.6,0c-2.8,0-4.8,1.6-6.1,4.7V212c-0.4,0.1-1,0.1-1.7,0.1c-0.7,0-1.2,0-1.6-0.1v-17.5
+        C370.9,192.4,370.3,190.7,369.1,189.5z" />
+          <path class="by-greensock-letter" d="M404.7,201h-15.4c0.2,5.7,2.3,8.6,6.5,8.6c2.3,0,4.7-0.7,7.2-2.1c0.7,0.6,1.1,1.4,1.3,2.4
+        c-2.6,1.8-5.6,2.7-8.9,2.7c-2.3,0-4.2-0.6-5.7-1.8c-1.5-1.2-2.5-2.7-3.1-4.5c-0.6-1.8-0.9-3.9-0.9-6.3c0-3.7,0.9-6.7,2.6-9
+        c1.7-2.3,4.1-3.5,7.1-3.5c3,0,5.3,1,7,3c1.6,2,2.4,4.5,2.4,7.5C404.9,198.9,404.8,200,404.7,201z M400,192.1
+        c-1-1.4-2.4-2.2-4.4-2.2c-1.9,0-3.5,0.8-4.5,2.3c-1.1,1.5-1.7,3.6-1.8,6.1h12.2v-0.7C401.4,195.4,400.9,193.6,400,192.1z" />
+          <path class="by-greensock-letter" d="M429.3,201h-15.4c0.2,5.7,2.3,8.6,6.5,8.6c2.3,0,4.7-0.7,7.2-2.1c0.7,0.6,1.1,1.4,1.3,2.4
+        c-2.6,1.8-5.6,2.7-8.9,2.7c-2.3,0-4.2-0.6-5.7-1.8c-1.5-1.2-2.5-2.7-3.1-4.5c-0.6-1.8-0.9-3.9-0.9-6.3c0-3.7,0.9-6.7,2.6-9
+        c1.7-2.3,4.1-3.5,7.1-3.5c3,0,5.3,1,7,3c1.6,2,2.4,4.5,2.4,7.5C429.5,198.9,429.4,200,429.3,201z M424.6,192.1
+        c-1-1.4-2.4-2.2-4.4-2.2c-1.9,0-3.5,0.8-4.5,2.3c-1.1,1.5-1.7,3.6-1.8,6.1h12.2v-0.7C426.1,195.4,425.6,193.6,424.6,192.1z" />
+          <path class="by-greensock-letter" d="M455,195.1v12.3c0,1.9,0.2,3.3,0.5,4.1c-0.5,0.5-1.2,0.7-2.1,0.7c-1.1,0-1.7-0.7-1.7-2.2v-13.8
+        c0-2.1-0.3-3.5-0.8-4.4s-1.5-1.3-2.8-1.3s-2.8,0.4-4.3,1.1c-1.5,0.7-2.7,1.7-3.6,2.8V212c-0.5,0.1-1,0.1-1.7,0.1
+        c-0.7,0-1.2,0-1.7-0.1v-23.9l0.3-0.3h1.3c0.7,0,1.2,0.2,1.4,0.5s0.3,0.9,0.3,1.8v1c1.1-1.1,2.4-1.9,3.9-2.6c1.6-0.7,3.1-1,4.6-1
+        c2.2,0,3.8,0.7,4.8,2.1C454.5,191,455,192.9,455,195.1z" />
+          <path class="by-greensock-letter" d="M461.1,208.9c0.1-1.1,0.7-2,1.7-2.8c3.2,2.3,6.5,3.4,9.8,3.4c2.4,0,4.2-0.5,5.6-1.5c1.4-1,2.1-2.4,2.1-4.1
+        c0-2.6-1.8-4.8-5.4-6.3l-5.7-2.5c-4.3-1.9-6.5-4.6-6.5-8.1c0-2.5,1-4.6,2.9-6.4c1.9-1.7,4.4-2.6,7.6-2.6s6.4,0.8,9.6,2.4
+        c0.1,1.1-0.4,2.1-1.4,2.9c-2.9-1.5-5.5-2.3-7.8-2.3s-4.1,0.5-5.4,1.6c-1.3,1.1-2,2.4-2,4.1c0,2.2,1.6,3.9,4.9,5.3l5.5,2.4
+        c4.9,2.1,7.3,5,7.3,8.8c0,2.8-1,5.1-2.9,6.8c-1.9,1.7-4.9,2.6-8.9,2.6S464.4,211.3,461.1,208.9z" />
+          <path class="by-greensock-letter" d="M509.1,200c0,4.3-1.1,7.7-3.4,10c-1.7,1.7-4,2.6-6.7,2.6s-5-0.9-6.7-2.6c-2.3-2.3-3.4-5.7-3.4-10
+        s1.1-7.7,3.4-10c1.7-1.7,4-2.6,6.7-2.6s5,0.9,6.7,2.6C508,192.3,509.1,195.6,509.1,200z M499,190c-2.3,0-4,1-5,2.9
+        c-1.1,1.9-1.6,4.3-1.6,7.1s0.5,5.1,1.6,7.1s2.8,2.9,5.1,2.9c1.6,0,2.9-0.5,3.9-1.5c1.8-1.8,2.7-4.6,2.7-8.4c0-2.8-0.5-5.1-1.6-7.1
+        C503,191,501.3,190,499,190z" />
+          <path class="by-greensock-letter" d="M529.3,196.3c0-0.2,0-0.5,0-1c0-0.5-0.1-1.1-0.4-1.9c-0.2-0.8-0.8-1.5-1.6-2.2c-0.9-0.7-1.9-1-3.3-1
+        c-1.9,0-3.4,0.9-4.5,2.6c-1.1,1.8-1.7,4.2-1.7,7.4c0,3.2,0.6,5.5,1.7,7.1c1.1,1.6,2.6,2.4,4.6,2.4c1.9,0,4.1-0.9,6.5-2.7
+        c0.9,0.6,1.5,1.3,1.7,2.2c-2.5,2.4-5.4,3.5-8.5,3.5c-3.2,0-5.5-1.2-7.1-3.6c-1.6-2.4-2.3-5.5-2.3-9.3c0-3.8,0.9-6.8,2.8-9
+        c1.9-2.2,4.2-3.3,7-3.3c1.5,0,2.8,0.2,3.9,0.7s2,1.1,2.7,1.8c1.2,1.5,1.8,3,1.8,4.4s-0.6,2.1-1.8,2.1
+        C530.3,196.5,529.9,196.4,529.3,196.3z" />
+          <path class="by-greensock-letter" d="M553.1,203.3l2,4.4c0.8,1.9,1.6,3.1,2.4,3.6c-0.5,0.7-1.2,1-2,1c-0.9,0-1.4-0.2-1.8-0.6
+        c-0.3-0.4-0.7-1-1.1-1.9l-2.4-5.1c-0.7-1.5-1.3-2.4-2-2.9c-0.7-0.5-1.5-0.7-2.5-0.7c-1,0-2.1,0-3.3,0.1V212c-0.4,0.1-1,0.1-1.6,0.1
+        s-1.2,0-1.7-0.1v-35.7l0.3-0.3h1.2c0.7,0,1.2,0.2,1.4,0.5c0.2,0.4,0.3,0.9,0.3,1.8v20l2.3-0.1c0.4,0,0.8-0.2,1-0.6l5.4-8
+        c0.4-0.6,0.8-1.1,1.2-1.3c0.3-0.3,0.8-0.4,1.5-0.4c0.7,0,1.2,0,1.6,0l0.3,0.4l-6.4,9.3c-0.4,0.6-0.8,1-1.1,1.2
+        c1.1,0.2,2.1,0.7,2.8,1.4C551.8,200.8,552.5,201.9,553.1,203.3z" />
+        </g>
+        <g id="logo-smoother">
+          <path class="smoother-letter" d="M276,138.3c0.3-3.2,1.8-5.8,4.3-7.7c6.9,4.5,13.6,6.8,20.1,6.8c4.1,0,7.3-0.9,9.7-2.8c2.4-1.8,3.6-4.2,3.6-7.1
+        c0-4.6-3.2-8.3-9.5-11.1l-11.7-5c-9.1-4-13.7-9.8-13.7-17.3c0-5.5,2.1-10,6.2-13.7c4.2-3.7,9.7-5.5,16.5-5.5
+        c6.9,0,13.7,1.7,20.5,5.1c-0.1,3.2-1.4,5.8-3.7,7.9c-6.3-3.1-11.6-4.7-16-4.7s-7.7,0.9-10,2.8c-2.3,1.8-3.4,4-3.4,6.5
+        s0.7,4.5,2.2,5.9c1.5,1.5,3.6,2.8,6.4,4l11.6,4.9c9.9,4.4,14.9,10.6,14.9,18.6c0,5.9-2.1,10.7-6.2,14.4c-4.1,3.7-10.4,5.5-18.6,5.5
+        C291,145.8,283.2,143.3,276,138.3z" />
+          <path class="smoother-letter" d="M359.6,113c0-3.5-0.5-6.1-1.5-7.6c-1-1.5-2.6-2.3-4.7-2.3c-3.8,0-7.6,2.1-11.3,6.4v35
+        c-1.1,0.3-2.7,0.4-4.8,0.4c-2,0-3.7-0.1-5-0.4v-49l0.7-0.7h3.6c3.4,0,5.2,2.1,5.4,6.3c4.4-4.5,9.2-6.8,14.5-6.8
+        c5.3,0,9,2.5,11.1,7.4c5.3-4.9,10.6-7.4,16-7.4c4.1,0,7.3,1.5,9.4,4.4c2.2,2.9,3.2,6.7,3.2,11.2v24.3c0,3.9,0.5,6.8,1.6,8.9
+        c-1.6,1.4-3.6,2.1-6.1,2.1c-3.4,0-5.1-2.1-5.1-6.2v-26.1c0-3.5-0.5-6-1.5-7.5s-2.6-2.2-4.7-2.2c-3.9,0-7.7,2.2-11.4,6.5v34.9
+        c-1.1,0.3-2.7,0.4-4.8,0.4s-3.7-0.1-4.8-0.4V113z" />
+          <path class="smoother-letter" d="M440.4,99.4c4.7,4.7,7,11.6,7,20.5s-2.3,15.7-7,20.4c-3.7,3.7-8.5,5.5-14.4,5.5c-5.9,0-10.7-1.8-14.4-5.5
+        c-4.7-4.7-7-11.5-7-20.4s2.3-15.7,7-20.5c3.7-3.7,8.5-5.5,14.4-5.5C432,93.9,436.8,95.7,440.4,99.4z M414.6,119.9
+        c0,12.3,3.8,18.4,11.4,18.4s11.4-6.1,11.4-18.4c0-3.5-0.3-6.5-1-9.1c-0.6-2.6-1.8-4.8-3.6-6.7c-1.8-1.9-4-2.8-6.8-2.8
+        s-5.1,0.9-6.8,2.8c-1.8,1.9-3,4.1-3.6,6.7C414.9,113.4,414.6,116.4,414.6,119.9z" />
+          <path class="smoother-letter" d="M490.4,99.4c4.7,4.7,7,11.6,7,20.5s-2.3,15.7-7,20.4c-3.7,3.7-8.5,5.5-14.4,5.5c-5.9,0-10.7-1.8-14.4-5.5
+        c-4.7-4.7-7-11.5-7-20.4s2.3-15.7,7-20.5c3.7-3.7,8.5-5.5,14.4-5.5C482,93.9,486.8,95.7,490.4,99.4z M464.6,119.9
+        c0,12.3,3.8,18.4,11.4,18.4s11.4-6.1,11.4-18.4c0-3.5-0.3-6.5-1-9.1c-0.6-2.6-1.8-4.8-3.6-6.7c-1.8-1.9-4-2.8-6.8-2.8
+        s-5.1,0.9-6.8,2.8c-1.8,1.9-3,4.1-3.6,6.7C464.9,113.4,464.6,116.4,464.6,119.9z" />
+          <path class="smoother-letter" d="M530.8,95.1c0.3,1.1,0.4,2.4,0.4,3.6s-0.1,2.5-0.4,3.5l-12.5-0.1v30.7c0,2.9,1.4,4.3,4.1,4.3h7
+        c0.5,1.3,0.8,2.6,0.8,4.1s0,2.5-0.1,2.9c-3.9,0.5-7.5,0.7-11,0.7c-6.8,0-10.2-3.3-10.2-9.8v-32.9l-7.3,0.1
+        c-0.3-1.1-0.4-2.2-0.4-3.5s0.1-2.5,0.4-3.6l7.3,0.1v-9.1c0-2.3,0.4-3.9,1.1-4.8c0.7-0.9,2.1-1.4,4.1-1.4h3.6l0.6,0.6v14.8
+        L530.8,95.1z" />
+          <path class="smoother-letter" d="M578.6,110.6v23.6c0,3.9,0.5,6.8,1.6,8.9c-1.7,1.4-3.8,2.1-6.1,2.1c-3.4,0-5.1-2.1-5.1-6.2v-25.9
+        c0-3.6-0.5-6.2-1.4-7.7c-0.9-1.5-2.5-2.3-4.8-2.3s-4.7,0.6-7.1,1.8c-2.4,1.2-4.5,2.8-6.3,4.7v34.9c-1.1,0.3-2.7,0.4-4.7,0.4
+        c-2,0-3.6-0.1-4.8-0.4V71.6l0.7-0.6h3.6c2,0,3.4,0.5,4.1,1.5c0.7,1,1.1,2.5,1.1,4.8v23.9c4.9-4.5,10.3-6.7,16.1-6.7
+        c4.5,0,7.8,1.5,10,4.5C577.5,101.9,578.6,105.8,578.6,110.6z" />
+          <path class="smoother-letter" d="M626.5,122.9h-29.7c0.2,4.7,1.2,8.4,3,11c1.8,2.6,4.8,3.9,9,3.9c4.2,0,8.8-1.3,13.9-3.9
+        c1.7,1.6,2.7,3.7,3.1,6.3c-5.3,3.7-11.6,5.6-18.8,5.6c-7.2,0-12.3-2.4-15.5-7.2c-3.2-4.8-4.8-11-4.8-18.7c0-7.7,1.8-14,5.4-18.8
+        c3.6-4.8,8.6-7.2,15-7.2c6.4,0,11.4,2,14.8,6.1c3.5,4,5.2,9.1,5.2,15.3C627.2,117.8,627,120.3,626.5,122.9z M615.3,104.8
+        c-1.7-2.5-4.2-3.8-7.6-3.8c-3.4,0-6,1.3-7.8,3.9c-1.8,2.6-2.8,6.2-3,10.8h21v-1.3C617.8,110.5,617,107.3,615.3,104.8z" />
+          <path class="smoother-letter" d="M633.6,99.7c0.5-2.3,1.7-4,3.6-5.2c4.4,1.1,7.3,4,8.7,8.9c2.7-5.9,7.1-8.9,13.1-8.9c1.6,0,3.3,0.2,5.2,0.6
+        c0,3.6-0.8,6.6-2.3,9.1c-0.4-0.1-1.7-0.2-4-0.4c-4.7,0-8.3,2.6-11,7.8v32.9c-1.1,0.3-2.8,0.4-4.8,0.4s-3.7-0.1-4.8-0.4v-34.6
+        C637.2,105.3,636,101.9,633.6,99.7z" />
+        </g>
+        <g id="logo-mouse">
+          <rect id="mouse-outline" x="687.23" y="22.73" width="115.94" height="191.75" rx="57.97" />
+          <rect id="mouse-wheel" x="738.65" y="57.48" width="15" height="39.31" rx="7.5" />
+        </g>
+      </svg>
+    </div>
+
+    <div class="grid-section">
+      <div class="grid-layout">
+        <div class="column column-1" data-speed="1.1">
+          <div class="column-content">
+            <div class="grid-image">
+              <img src="Imagenes_INTRO/img1.jpg" alt="">
+            </div>
+            <div class="grid-image">
+              <img src="Imagenes_INTRO/img2.jpg" alt="">
+            </div>
+            <div class="grid-image">
+              <img src="Imagenes_INTRO/img3.jpg" alt="">
+            </div>
+          </div>
+        </div>
+        <div class="column column-2" data-speed="1.01">
+          <div class="column-content">
+            <div class="grid-image">
+              <img src="Imagenes_INTRO/img4.jpg" alt="">
+            </div>
+            <div class="grid-image">
+              <img src="Imagenes_INTRO/img5.jpg" alt="">
+            </div>
+            <div class="grid-image">
+              <img src="Imagenes_INTRO/img6.jpg" alt="">
+            </div>
+          </div>
+        </div>
+        <div class="column column-3" data-speed="1.1">
+          <div class="column-content">
+            <div class="grid-image">
+              <img src="Imagenes_INTRO/img7.jpg" alt="">
+            </div>
+            <div class="grid-image">                                                                
+              <img src="Imagenes_INTRO/img8.jpg" alt="">
+            </div>
+            <div class="grid-image">
+              <img src="Imagenes_INTRO/img9.jpg" alt="">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="spacer"></div>
+
+    <section class="parallax-section">
+      <img class="parallax-image" src="Imagenes_INTRO/img10.jpg" data-speed="auto">
+    </section>
+
+    <div class="spacer"></div>
+
+    <div class="pin-section">
+      <div class="pin-content pin-content-1">
+        <div class="pin-box">
+          <img class="pin-image" src="Imagenes_INTRO/img11.jpg">
+        </div>
+        <div class="pin-box">
+          <img class="pin-image" src="Imagenes_INTRO/img12.jpg">
+        </div>
+        <div class="pin-box">
+          <img class="pin-image" src="Imagenes_INTRO/img18.jpg">
+        </div>
+      </div>
+
+      <div class="pin-content pin-content-2">
+        <div class="pin-box">
+          <img class="pin-image" src="Imagenes_INTRO/img14.jpg">
+        </div>
+        <div class="pin-box">
+          <img class="pin-image" src="Imagenes_INTRO/img15.jpg">
+        </div>
+        <div class="pin-box">
+          <img class="pin-image" src="Imagenes_INTRO/img16.jpg">
+        </div>
+      </div>
+    </div>
+
+    <div class="spacer">
+      <section>
+        <section id="Leyenda">
+            <p>
+                 Bienvenido a “Escala de Grises”, un catálogo de tatuadores mexicanos, seleccionados para que te puedas dar una rayita, como dios manda.
+                 Entre ellos encontrarás una amplia variedad de estilos y personalidades.
+                 Al presionar “continuar” podrás ver algunos de sus trabajos, y posteriormente encontrarás toda su información de una manera más puntual.   
+
+            </p>
+        </section>
+       <!--button class="boton">CONTINUAR</button--><!--Primer intento de boton-->
+       <a href="Tatuadores.html" style="text-decoration: none;">
+       <button class="boton">CONTINUAR</button>
+       </a>
+       <!--a id="boton" type="button--" href="Tatuadores.html">CONTINUAR</a--><!--Segundo intento de boton-->
+      </section>
+    </div>
+</div>
+
+</body>
+ <script src="script.js"></script>
+</html>
+gsap.registerPlugin(ScrollTrigger, ScrollSmoother);
+
+const smoother = ScrollSmoother.create({
+  smooth: 2,
+  speed: 2,
+  effects: true,
+ // normalizeScroll: true,
+  smoothTouch: 0.1,
+});
+
+let paths = gsap.utils.toArray("#logo-scroll path, #logo-smoother path, #logo-mouse");
+let byGreensock = document.querySelector("#by-greensock");
+
+let distPaths = gsap.utils.distribute({
+  base: -300,
+  amount: 600,
+});
+
+let logoTl = gsap.timeline({
+  scrollTrigger: {
+    trigger: ".logo-section",
+    scrub: 1,
+    start: "bottom 95%",
+    end: "bottom center"
+  }
+});
+
+logoTl.to(paths, { x: distPaths })
+  .to([...paths, byGreensock], { opacity: 0 }, 0)
+
+let gridTl = gsap.timeline({
+  scrollTrigger: {
+    trigger: ".grid-section",
+    scrub: 1,
+    start: "top center",
+    end: "bottom+=10% bottom",
+  },
+  defaults: {
+    ease: "power1.inOut"
+  }
+});
+
+gridTl.add("start")
+  .from(".grid-layout", {
+    ease: "power1",
+    scale: 3
+  }, "start")
+  .from(".column-1 .grid-image", {
+    duration: 0.6,
+    xPercent: i => -((i + 1) * 40 + i * 100),
+    yPercent: i => (i + 1) * 40 + i * 100
+  }, "start")
+  .from(".column-3 .grid-image", {
+    duration: 0.6,
+    xPercent: i => (i + 1) * 40 + i * 100,
+    yPercent: i => (i + 1) * 40 + i * 100
+  }, "start");
+
+gsap.from(".parallax-section", {
+  scale: 1/3,
+  scrollTrigger: {
+    trigger: ".parallax-section",
+    scrub: 1
+  }
+});
+
+let pinSection = document.querySelector(".pin-section")
+let pinContent1 = document.querySelector(".pin-content-1")
+let pinContent2 = document.querySelector(".pin-content-2")
+
+let pinTl = gsap.timeline({
+  scrollTrigger: {
+    pin: true,
+    trigger: pinSection,
+    scrub: true,
+    start: "top top",
+    end: () => `$+=${pinContent1.offsetWidth}`,
+    invalidateOnRefresh: true
+  }
+});
+
+pinTl.fromTo(".pin-content-1", {
+  x: () => document.body.clientWidth * 0.9
+}, {
+  x: () => -(pinContent1.offsetWidth),
+  ease: "none"
+}, 0)
+
+pinTl.fromTo(".pin-content-2", {
+  x: () => -pinContent2.offsetWidth + document.body.clientWidth * 0.1
+}, {
+  x: () => document.body.clientWidth, 
+  ease: "none"
+}, 0);
+
+* {
+  position: relative;
+  box-sizing: border-box;
+}
+
+body {
+  background: #222;
+  font-family: "Mori";
+  font-size:24px;
+  color:rgb(255, 252, 225);
+}
+
+svg {
+  overflow: visible !important;
+}
+
+#Titulo{
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;  
+
+}
+
+#Leyenda{
+  font-family:"Castoro Titling", serif;
+  font-size: 20px;
+  margin: 0 auto;
+  text-align: center;
+
+}
+
+.boton{
+    appearance:none;
+    border: 1px solid;
+    background-color: white;
+    box-shadow: 2px 2px 0 2px #0000;
+    cursor: pointer;
+    transition: 0.1s ease;
+    padding: 0.5em 1em;
+    font-family:"Castoro Titling", serif;
+    font-size: 1.3rem;
+    display: block;
+    margin: 0 auto;
+    color: #222;
+    text-decoration: none;
+}
+
+.boton:active{
+    box-shadow: -2px -2px 0 2px #000,
+      inset 2px 2px 6px #0008;
+    translate: 2px 2px;
+    color: #222;
+    text-decoration: none;
+
+}
+
+.parallax-section {
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  top: 0;
+  padding: 0 1rem;
+  transform-origin: center top;
+}
+
+.parallax-image {
+  height: 200vh;
+  width: 100%;
+  object-fit: cover;
+  will-change: transform;  
+}
+
+.logo-section {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;  
+}
+
+.logo-section svg {
+  width: 60%;
+}
+
+.grid-section {
+  width: 100%;
+  overflow: visible;
+  z-index: 2;
+}
+
+.grid-layout {
+  display: flex;
+  display: grid;
+  height: 100%;
+  width: 100%;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-gap: 1rem;
+  transform-origin: center top;
+}
+
+.column {
+  height: 100%;
+}
+
+.panel {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.column-content {
+  display: grid;
+  grid-template-rows: 45vh 45vh 45vh;
+  grid-gap: 1rem;
+  height: 100%;
+}
+
+.grid-image {
+  width: 100%;  
+}
+
+.grid-image img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pin-section {
+  height: 100vh;
+  overflow: hidden;
+  display: grid;
+  grid-row-gap: 1rem;
+  grid-template-rows: 1fr 1fr;
+}
+
+.pin-content {
+  width: 300%;  
+  display: grid;
+  grid-column-gap: 1rem;
+  grid-template-columns: 1fr 1fr 1fr;
+  will-change: transform;
+}
+
+.pin-box {
+  height: 100%;
+  width: 100%;
+}
+
+.pin-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.spacer {
+  height: 20vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.scroll-letter {
+  fill: #fff;
+}
+
+.smoother-letter,
+#mouse-wheel {
+  fill: #88ce02;
+}
+
+.by-greensock-letter {
+  fill: #fff;
+  opacity: 0.6;
+}
+
+#mouse-outline {
+  fill: none;
+  stroke: #fff;
+  stroke-miterlimit: 10;
+  stroke-width: 13px;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body{
+    background: linear-gradient(#222, #000);
+    font-family: "Castoro Titling", serif;
+    color: white;
+
+}
+
+nav{
+    background: white;
+    color: #222;
+    font-family: "Castoro Titling", serif;
+    font-size: 95px;
+    text-align: center;
+}
+
+main{
+    margin-top: 60px;
+}
+
+.grid{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 60px;
+}
+
+a{
+    appearance:none;
+    border: 1px solid;
+    background-color:#222;
+    box-shadow: 2px 2px 0 2px #0000;
+    cursor: pointer;
+    transition: 0.1s ease;
+    padding: 0.5em 1em;
+    font-family:"Castoro Titling", serif;
+    font-size: 1.3rem;
+    display: block;
+    width:fit-content;
+    margin:0 auto;
+    color: white;
+    text-decoration: none;
+    align-items: center;
+    z-index: 4;
+}
+
+h2{
+    font-family: "Castoro Titling", serif ;
+    font-size:70px ;
+    text-align: center;
+}
+
+footer h3{
+    background: white;
+    color: black;
+    font-family:  "IM Fell English SC", serif;
+    text-align: center;
+}
+
+footer p{
+    background: black;
+    color: white;
+    text-align: center;
+}
+
+.slider-box{
+    width: 1280px;
+    height: auto;
+    margin: 10px auto 0;
+    overflow: hidden;
+}
+.slider-box ul{
+    display: flex;
+    padding: 0;
+    gap:260px;
+    width: calc(300px*7);
+    animation: slider 5s infinite alternate ease-in-out;
+}
+.slider-box li{
+    width: calc(300px/7);
+    list-style: none;
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.slider-box img{
+    width: 300px;
+    height: 476px;
+    object-fit: cover;
+}
+@keyframes slider{
+    0%   { margin-left: 0px; }
+    10%  { margin-left: 0px; }
+
+    14%  { margin-left: -14.28px; }
+    24%  { margin-left: -14.28px; }
+
+    28%  { margin-left: -28.57px; }
+    38%  { margin-left: -28.57px; }
+
+    42%  { margin-left: -42.85px; }
+    52%  { margin-left: -42.85px; }
+
+    56%  { margin-left: -57.14px; }
+    66%  { margin-left: -57.14px; }
+
+    70%  { margin-left: -71.42px; }
+    80%  { margin-left: -71.42px; }
+
+    84%  { margin-left: -85.71px; }
+    100% { margin-left: -85.71px; }
+}
+
+
+
+@media(max-width: 600px){
+    body{
+        padding: 5px;
+    }
+    .slider-box{
+        width: 100%;
+    }
+   
+}
+
+
+
+
+@media (max-width:900px){
+    .grid{
+        grid-template-columns: repeat(6,2fr);
+    }
+    .name{
+        grid-column: span 3;
+    }
+   
+}
+
+/*Movil*/
+
+@media(max-width:600px){
+
+    .grid{
+        grid-template-columns: 1fr;
+    }
+
+    .name{
+        grid-column: span 1;
+    }
+
+}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="Tatuadores.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Castoro+Titling&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="Imagenes_INTRO/Cabeza ta.ico" type="image/x-icon">
+    <title>Tatuadores </title>
+</head>
+<body>
+
+ <header>
+  <img src="Imagenes_INTRO/Cabeza tatuaje.jpg" alt="Mi logo" width="100">
+  <!--i class="fa-brands fa-instagram"></i-->
+  <!--i class="fa-brands fa-google"></i-->
+ </header>
+ <nav>
+    <p>ESCALA DE GRISES</p>
+ </nav>
+    <main class="grid">
+        <article class="Gang">
+              <h2 class="name_g">
+                Gangsta Fairy
+              </h2>
+         <div class="slider-box">
+            <ul>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.1.png" alt="1">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.2.png" alt="2">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.3.png" alt="3">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.4.png" alt="4">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.5.png" alt="5">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.6.png" alt="6">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.7.png" alt="7">
+                </li>
+            </ul>
+         </div>
+            <a href="Gangsta.html">Conocer mas</a>
+        </article>
+        <article>
+            <h2 class="name">
+                "Ignis Ink"
+            </h2>
+            <div class="slider-box">
+                <ul>
+                     <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.8.png" alt="8">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.9.png" alt="9">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.10.png" alt="10">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.11.png" alt="11">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.12.png" alt="12">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.13.png" alt="13">
+                </li>
+                </ul>
+            </div>
+            <a href="Ignis.html">Conocer mas</a>
+        </article>
+        <article>
+             <h2 class="name">
+                "Eduardo Camacho"
+            </h2>
+            <div class="slider-box">
+                <ul>
+                    <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.14.png" alt="14">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.15.png" alt="15">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.16.png" alt="16">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.17.png" alt="17">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.18.png" alt="18">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.19.png" alt="19">
+                </li>
+                <li>
+                    <img src="Imagenes_CARRUSEL/SLIDE.20.png" alt="20">
+                    </li>
+                </ul>
+            </div>
+            <a href="Camacho.html">Conocer mas</a>
+        </article>
+    </main>
+    <footer>
+        <h3>Roberto Hernandez Reyes</h3>
+        <p>Proyecto final "Diseño de Paginas Web"</p>
+    </footer>
+    
+</body>
+</html>
